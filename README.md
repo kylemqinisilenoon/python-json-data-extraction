@@ -2,8 +2,19 @@
 
 ## Project overview
 
-A small Python project demonstrating how to work with structured records stored in a list of dictionaries. The program selects one record and retrieves individual values using dictionary keys.
+This project is a beginner-friendly Python program that demonstrates how to organise and retrieve information using lists and dictionaries.
 
+Imagine storing several jokes in a collection. Each joke has its own category, question, answer and ID. Instead of searching through the collection manually, the program selects a specific record and retrieves the information stored under its keys.
+
+The project demonstrates how Python can select records, access individual values and display structured information.
+
+## Try the interactive demo
+
+Want to see how it works? Try the browser-based demonstration:
+
+[Open the Interactive Demo](https://kylemqinisilenoon.github.io/python-data-extraction-demo.html)
+
+Note: The interactive demo recreates the program's behaviour in JavaScript. It does not execute the original Python file.
 ## What the program demonstrates
 
 - Creating and working with a list of dictionaries
